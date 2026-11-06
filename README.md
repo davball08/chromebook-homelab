@@ -44,3 +44,11 @@ Configured SSH and Tailscale to allow secure remote management of the server fro
  ## Status
 
  Actively ongoing personal project with planned upgrades
+
+ ## Project Screenshots
+
+### Docker Container Management
+![Portainer dashboard showing deployed containers](screenshots/portainer.png)
+
+### Homelab Dashboard
+![Homepage dashboard showing self-hosted services](screenshots/homepage.png)
