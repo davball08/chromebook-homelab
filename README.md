@@ -40,3 +40,7 @@ Configured SSH and Tailscale to allow secure remote management of the server fro
 - Remote access and networking
 - Service monitoring
 - Troubleshooting and debugging
+
+ ## Status
+
+ Actively ongoing personal project with planned upgrades
